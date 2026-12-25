@@ -2,11 +2,13 @@
 
 A music studio made of blocks, written entirely in Rust. Every instrument is synthesised live; there are no sample packs to download.
 
-[Try a song in your browser](https://reterret.github.io/blockhaus/)
+[Download for Windows](https://github.com/reterret/blockhaus/releases/latest/download/Blockhaus-windows.zip) or [try a song in your browser](https://reterret.github.io/blockhaus/)
 
 ![The Song view, with patterns laid out as coloured bricks](docs/img/song.png)
 
-You need [Rust](https://rustup.rs). It was built and tested on Windows 10, and hasn't been tried on Mac or Linux.
+To use the download, unpack the zip and open Blockhaus.exe. Windows may warn that it doesn't recognise the app, because it isn't signed; choose More info, then Run anyway.
+
+To build it yourself you need [Rust](https://rustup.rs). It was built and tested on Windows 10, and hasn't been tried on Mac or Linux.
 
 ```powershell
 git clone https://github.com/reterret/blockhaus

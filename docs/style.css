@@ -81,6 +81,9 @@ img { display: block; max-width: 100%; height: auto; }
 
 .run { display: grid; grid-template-columns: 1fr 1.2fr; gap: 2rem 4rem; align-items: start; }
 .code { background: var(--ink); color: var(--chalk); padding: 1.5rem; }
+.side .key { margin-top: 1.5rem; }
+.code h3 { margin: 0 0 .5rem; font-size: 1.35rem; line-height: 1.2; }
+.code p { margin-bottom: 1.25rem; color: var(--chalk-soft); }
 .code pre { overflow-x: auto; font: 400 1rem/1.8 Consolas, Menlo, "DejaVu Sans Mono", monospace; }
 .code .key { margin-top: 1.25rem; }
 .code :focus-visible { outline-color: var(--chalk); }

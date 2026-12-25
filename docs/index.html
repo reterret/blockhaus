@@ -27,7 +27,7 @@
     <div class="pitch">
       <p>Blockhaus is a free music studio you can use without knowing how one works. Lay beats, drop in chords and stack them into a song.</p>
       <div class="actions">
-        <a class="key sun" href="#run">Run it yourself</a>
+        <a class="key sun" href="https://github.com/reterret/blockhaus/releases/latest/download/Blockhaus-windows.zip">Download for Windows</a>
         <a class="key" href="https://github.com/reterret/blockhaus">See the code</a>
       </div>
     </div>
@@ -66,15 +66,18 @@
 
   <section class="wrap run" id="run">
     <div class="side">
-      <h2>Run it yourself</h2>
-      <p>You need <a href="https://rustup.rs">Rust</a> and <a href="https://git-scm.com/downloads">Git</a>. The first build takes a few minutes; after that it opens straight away.</p>
-      <p>Blockhaus was built and tested on Windows 10. It hasn't been tried on Mac or Linux.</p>
+      <h2>Get Blockhaus</h2>
+      <p>Download the zip (7 MB), unpack it and open Blockhaus.exe. There's nothing to install.</p>
+      <p>Windows may warn that it doesn't recognise the app, because it isn't signed. Choose More info, then Run anyway.</p>
+      <a class="key sun" href="https://github.com/reterret/blockhaus/releases/latest/download/Blockhaus-windows.zip">Download for Windows</a>
     </div>
     <div class="code">
+      <h3>Or build it from the code</h3>
+      <p>You need <a href="https://rustup.rs">Rust</a> and <a href="https://git-scm.com/downloads">Git</a>. It was tested on Windows 10, and hasn't been tried on Mac or Linux.</p>
       <pre id="commands">git clone https://github.com/reterret/blockhaus
 cd blockhaus
 cargo run --release</pre>
-      <button class="key sun" id="copy" type="button">Copy</button>
+      <button class="key" id="copy" type="button">Copy</button>
     </div>
   </section>
 </main>
