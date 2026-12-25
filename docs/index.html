@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Blockhaus: build songs out of blocks</title>
+<meta name="description" content="A free music studio made of blocks, written in Rust. Pick a style, get a finished little song, and change anything in it.">
+<meta name="theme-color" content="#B9BFCC">
+<meta property="og:title" content="Blockhaus">
+<meta property="og:description" content="Build songs out of blocks. A free music studio written in Rust.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://reterret.github.io/blockhaus/">
+<meta property="og:image" content="https://reterret.github.io/blockhaus/img/song.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top wrap">
+  <img class="logo" src="logo.svg" alt="Blockhaus" width="215" height="36">
+  <a class="plain" href="https://github.com/reterret/blockhaus">GitHub</a>
+</header>
+
+<main>
+  <section class="hero wrap">
+    <h1>Build songs out of blocks</h1>
+    <div class="pitch">
+      <p>Blockhaus is a free music studio you can use without knowing how one works. Lay beats, drop in chords and stack them into a song.</p>
+      <div class="actions">
+        <a class="key sun" href="#run">Run it yourself</a>
+        <a class="key" href="https://github.com/reterret/blockhaus">See the code</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="board" aria-labelledby="board-title">
+    <div class="wrap">
+      <div class="bar">
+        <button class="key go" id="play" type="button"><span class="play-mark" aria-hidden="true"></span><span id="play-text">Play</span></button>
+        <button class="key" id="fill" type="button">Fill it</button>
+        <button class="key" id="clear" type="button">Clear it</button>
+        <p id="board-title">Press Play, then click any space to add or remove a brick.</p>
+      </div>
+      <div class="lanes" id="lanes"><div class="field" aria-hidden="true"><i id="head"></i></div></div>
+      <p class="note" id="status" role="status">Six parts of the demo song, played by Blockhaus itself.</p>
+      <noscript><img src="img/song.png" alt="The Song view, with patterns laid out as coloured bricks" width="1440" height="900"></noscript>
+    </div>
+  </section>
+
+  <section class="wrap views">
+    <h2>Take a look around</h2>
+    <div class="tabs" role="tablist" aria-label="Views"></div>
+    <div class="screen" id="screen" role="tabpanel" tabindex="0">
+      <p id="caption">Pick a style and you get a finished little song. Everything in it can be changed.</p>
+      <a id="shot-link" href="img/start.png"><img id="shot" src="img/start.png" alt="The start screen, offering eight styles from House to Shuffle" width="1440" height="900"></a>
+    </div>
+  </section>
+
+  <section class="wrap sounds">
+    <div class="side">
+      <h2>86 sounds, no sample packs</h2>
+      <p>Every one is worked out by the app as you play it, so there is nothing extra to fetch. You can also load your own WAV files or record a microphone.</p>
+    </div>
+    <div class="wall" id="wall"></div>
+  </section>
+
+  <section class="wrap run" id="run">
+    <div class="side">
+      <h2>Run it yourself</h2>
+      <p>You need <a href="https://rustup.rs">Rust</a> and <a href="https://git-scm.com/downloads">Git</a>. The first build takes a few minutes; after that it opens straight away.</p>
+      <p>Blockhaus was built and tested on Windows 10. It hasn't been tried on Mac or Linux.</p>
+    </div>
+    <div class="code">
+      <pre id="commands">git clone https://github.com/reterret/blockhaus
+cd blockhaus
+cargo run --release</pre>
+      <button class="key sun" id="copy" type="button">Copy</button>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Blockhaus belongs to everyone. It's released under the <a href="https://unlicense.org">Unlicense</a>, so you can copy it, change it or sell it, and you don't have to credit anyone.</p>
+    <a href="https://github.com/reterret/blockhaus/issues">Report a problem</a>
+  </div>
+</footer>
+<script src="data.js"></script>
+<script src="page.js"></script>
+</body>
+</html>
